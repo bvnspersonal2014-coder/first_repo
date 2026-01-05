@@ -1,0 +1,19 @@
+git init 
+    used to initialise a local git repository 
+    it enables to track changes made to the directory 
+
+git add , git add . 
+    adds the file to the git tracking 
+
+git status 
+    status of the repo 
+
+git commit -m "message goes in here "
+    for creating a new safe point 
+    the message generally has info about the changes 
+    genreally written in present tense 
+
+git log 
+    provide information / track of commits 
+    its time , author , commits's hash , commit message ..etc 
+    hash uniquely identifies the commit 

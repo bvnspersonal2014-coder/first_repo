@@ -1,0 +1,13 @@
+Git -> verson control system 
+
+Version Control 
+    keep track of safe points in develoopment process ( these point are known as versions )
+    very helpful when we mess up in future ways , we can always roll back to previous safe points
+
+
+ Working directory
+    current directory 
+
+Staging ares 
+    intermediate phase , where we can choose which files we need to commit to the repositiry 
+    genreally red ( on files ) shows not tracked by git , green for tracj=king 
