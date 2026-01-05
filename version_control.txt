@@ -9,5 +9,10 @@ Version Control
     current directory 
 
 Staging ares 
-    intermediate phase , where we can choose which files we need to commit to the repositiry 
+    intermediate phase , where we can choose which files we need to commit to the repositiry ( by git add , git add .)
     genreally red ( on files ) shows not tracked by git , green for tracj=king 
+
+    some times we dont need all of the files to be tracked or committed so the staging area is where we can decide which file to track and which to ignoere 
+
+
+Head -> where we are working currently among the different branches in git 
